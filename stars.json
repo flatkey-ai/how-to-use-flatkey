@@ -1,7 +1,7 @@
 {
   "repository": "flatkey-ai/how-to-use-flatkey",
   "latest": {
-    "date": "2026-12-01",
+    "date": "2026-12-03",
     "stars": 2
   },
   "history": [
@@ -591,6 +591,10 @@
     },
     {
       "date": "2026-12-01",
+      "stars": 2
+    },
+    {
+      "date": "2026-12-03",
       "stars": 2
     }
   ]
