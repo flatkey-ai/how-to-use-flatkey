@@ -53,10 +53,8 @@ class ProjectLayoutTest(unittest.TestCase):
             with self.subTest(name=name):
                 self.assertIn(name, content)
 
-    def test_readme_mentions_flatkey_savings(self):
-        content = read("README.md")
-        self.assertIn("flatkey.ai", content)
-        self.assertIn("40%", content)
+    def test_readme_links_current_prices(self):
+        self.assertIn("https://flatkey.ai/models", read("README.md"))
 
     def test_readme_links_to_sample_directories(self):
         content = read("README.md")

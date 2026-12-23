@@ -14,7 +14,7 @@ const client = new OpenAI({
   baseURL: "https://router.flatkey.ai/v1",
 });
 
-const model = process.env.FLATKEY_IMAGE_MODEL || "gpt-image-1";
+const model = process.env.FLATKEY_IMAGE_MODEL || "gpt-image-2.6-flare";
 const prompt =
   process.argv.slice(2).join(" ") ||
   "A clean product-style image of a brass key labeled Flatkey on a white desk";

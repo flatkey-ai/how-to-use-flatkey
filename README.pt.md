@@ -22,7 +22,7 @@ Substituicoes opcionais:
 
 ```bash
 export FLATKEY_CHAT_MODEL="gpt-5.5"
-export FLATKEY_IMAGE_MODEL="gpt-image-1"
+export FLATKEY_IMAGE_MODEL="gpt-image-2.6-flare"
 ```
 
 ## Exemplos

@@ -5,7 +5,7 @@
 Languages: English | [日本語](README.jp.md) | [中文](README.cn.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 Sample projects for calling Flatkey through the OpenAI-compatible router.
-Use [flatkey.ai](https://flatkey.ai) to save up to 40% on AI model costs.
+[flatkey.ai](https://flatkey.ai) lists most of its models at least 20% below their official price. Current prices: [flatkey.ai/models](https://flatkey.ai/models).
 
 ## Setup
 
@@ -23,7 +23,7 @@ Optional overrides:
 
 ```bash
 export FLATKEY_CHAT_MODEL="gpt-5.5"
-export FLATKEY_IMAGE_MODEL="gpt-image-1"
+export FLATKEY_IMAGE_MODEL="gpt-image-2.6-flare"
 ```
 
 ## Samples
