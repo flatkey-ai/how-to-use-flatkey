@@ -4,6 +4,8 @@
 
 Languages: English | [日本語](README.jp.md) | [中文](README.cn.md) | [Español](README.es.md) | [Português](README.pt.md)
 
+[Flatkey](https://flatkey.ai) is an AI infrastructure platform with one API key for AI models and tools: images (Nano Banana 3, GPT Image 2.6), video (Seedance 2.5, Kling 4.0, Wan 3.0) and text (Gemini, DeepSeek, Qwen, Kimi, GLM).
+
 Sample projects for calling Flatkey through the OpenAI-compatible router.
 [flatkey.ai](https://flatkey.ai) lists most of its models at least 20% below their official price. Current prices: [flatkey.ai/models](https://flatkey.ai/models).
 

@@ -4,6 +4,8 @@
 
 言語: [English](README.md) | 日本語 | [中文](README.cn.md) | [Español](README.es.md) | [Português](README.pt.md)
 
+[Flatkey](https://flatkey.ai) は、1 つの API キーで AI モデルとツールを使える AI インフラプラットフォームです。画像（Nano Banana 3、GPT Image 2.6）、動画（Seedance 2.5、Kling 4.0、Wan 3.0）、テキスト（Gemini、DeepSeek、Qwen、Kimi、GLM）に対応しています。
+
 OpenAI 互換ルーター経由で Flatkey を呼び出すサンプルプロジェクトです。
 
 ## セットアップ

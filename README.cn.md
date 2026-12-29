@@ -4,6 +4,8 @@
 
 语言: [English](README.md) | [日本語](README.jp.md) | 中文 | [Español](README.es.md) | [Português](README.pt.md)
 
+[Flatkey](https://flatkey.ai) 是 AI 基础设施平台，一个 API 密钥即可使用各类 AI 模型和工具：图像（Nano Banana 3、GPT Image 2.6）、视频（Seedance 2.5、Kling 4.0、Wan 3.0）和文本（Gemini、DeepSeek、Qwen、Kimi、GLM）。
+
 这些示例项目演示如何通过 OpenAI 兼容路由调用 Flatkey。
 
 ## 设置

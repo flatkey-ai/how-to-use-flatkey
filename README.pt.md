@@ -4,6 +4,8 @@
 
 Idiomas: [English](README.md) | [日本語](README.jp.md) | [中文](README.cn.md) | [Español](README.es.md) | Português
 
+A [Flatkey](https://flatkey.ai) é uma plataforma de infraestrutura de IA com uma só chave de API para modelos e ferramentas de IA: imagens (Nano Banana 3, GPT Image 2.6), vídeo (Seedance 2.5, Kling 4.0, Wan 3.0) e texto (Gemini, DeepSeek, Qwen, Kimi, GLM).
+
 Projetos de exemplo para chamar a Flatkey pelo roteador compativel com OpenAI.
 
 ## Configuracao
